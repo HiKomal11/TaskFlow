@@ -46,41 +46,40 @@ TaskFlow is a full-stack task management application built using the MERN stack.
 | Backend | Node.js, Express.js |
 | Database | MongoDB Atlas, Mongoose |
 | Authentication | JSON Web Tokens (JWT), bcrypt |
-| API Testing | Postman |
 | Development Tools | Visual Studio Code, CodeZero, Git, GitHub |
 
 ## Application Architecture
 
 ```text
-                  TaskFlow Application
+                 TaskFlow Application
 
-       React + Vite Frontend
-       ├── Authentication
-       ├── Task Form
-       ├── Dashboard
-       ├── Search and Filters
-       └── Task List
-                 |
-                 | HTTP / JSON
-                 v
-          Express + Node.js
-          ├── Authentication Routes
-          ├── Task Routes
-          ├── Controllers
-          ├── Authentication Middleware
-          └── Error Handling Middleware
-                 |
-                 | Mongoose
-                 v
-             MongoDB Atlas
-          ├── User Collection
-          └── Task Collection
+      React + Vite Frontend
+      ├── Authentication
+      ├── Task Form
+      ├── Dashboard
+      ├── Search and Filters
+      └── Task List
+                |
+                | HTTP / JSON
+                v
+         Express + Node.js
+         ├── Authentication Routes
+         ├── Task Routes
+         ├── Controllers
+         ├── Authentication Middleware
+         └── Error Handling Middleware
+                |
+                | Mongoose
+                v
+            MongoDB Atlas
+         ├── User Collection
+         └── Task Collection
 ```
 
 ## Project Structure
 
 ```text
-taskflow/
+TaskFlow/
 ├── client/
 │   └── src/
 │       ├── api/
@@ -139,11 +138,9 @@ Create a MongoDB Atlas cluster, create a database user, and allow your developme
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/taskflow.git
-cd taskflow
+git clone https://github.com/HiKomal11/TaskFlow.git
+cd TaskFlow
 ```
-
-Replace `YOUR_USERNAME` with your GitHub username.
 
 ### 2. Set up the backend
 
@@ -257,33 +254,29 @@ Authorization: Bearer YOUR_JWT_TOKEN
 
 The API returns JSON error responses with an appropriate HTTP status code and an error message. Validation failures, unauthorised requests, missing resources, and server errors are handled by the backend error-handling middleware.
 
-## Testing with Postman
+## Testing and Test Coverage
 
-The Postman collection is available at:
+A testing plan was prepared to cover the main application modules and important edge cases.
 
-`postman/TaskFlow.postman_collection.json`
+The planned testing areas include:
 
-To test the backend:
+1. User registration and login.
+2. JWT authentication and protected routes.
+3. Task creation, editing, updating, and deletion.
+4. Changes to task status, priority, description, title, and due date.
+5. Search and filtering functionality.
+6. Dashboard statistics.
+7. Invalid inputs, unauthorised access, and API error handling.
 
-1. Start the backend server.
-2. Import the Postman collection.
-3. Register a user or log in.
-4. Use the returned authentication token for protected task requests.
-5. Test task creation, retrieval, updates, deletion, filtering, and validation errors.
+CodeZero was used to review the source code and prepare a practical testing strategy. The proposed test cases were not executed by CodeZero.
 
-The collection includes task API requests and a validation-failure example.
+Runtime test results should be recorded separately from the prepared testing plan.
 
-## Screenshots
-
-Application screenshots can be added to the `screenshots/` directory to demonstrate the user interface and important workflows.
-
-CodeZero activity screenshots are available in `screenshots/code0/`.
-
-## AI-Assisted Development Experience – CodeZero
+## CodeZero – AI-Assisted Development Experience
 
 CodeZero was used as an AI-assisted development and code-review tool. It helped with understanding the existing codebase, reviewing implementation quality, examining security and edge cases, and preparing a testing strategy.
 
-Four activities were completed:
+Four activities were completed.
 
 ### Activity 1 – Project Architecture and Source Code Understanding
 
@@ -338,7 +331,7 @@ Four activities were completed:
 - Reviewed task creation, editing, status changes, priority changes, and deletion.
 - Prepared search, filtering, and dashboard test cases.
 - Identified negative, boundary-value, and edge-case scenarios.
-- Considered manual Postman testing and future automated testing.
+- Considered future automated testing possibilities.
 
 **Evidence:**
 
@@ -350,7 +343,7 @@ Four activities were completed:
 
 For detailed activity descriptions and independent review notes, see [`CODE0_USAGE.md`](CODE0_USAGE.md).
 
-**Note:** CodeZero was used for analysis and review. It did not modify project files or execute the proposed test cases. Runtime testing should be documented separately from the testing plan.
+**Note:** CodeZero was used for analysis and review. It did not modify project files or execute the proposed test cases.
 
 ## Future Improvements
 
@@ -360,3 +353,10 @@ For detailed activity descriptions and independent review notes, see [`CODE0_USA
 - Pagination for larger task collections.
 - Further security and accessibility improvements.
 
+## Author
+
+**Komal Pandey**
+
+GitHub: [HiKomal11](https://github.com/HiKomal11)
+
+Project Repository: [TaskFlow](https://github.com/HiKomal11/TaskFlow)
