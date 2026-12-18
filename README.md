@@ -360,18 +360,3 @@ For detailed activity descriptions and independent review notes, see [`CODE0_USA
 - Pagination for larger task collections.
 - Further security and accessibility improvements.
 
-## Publishing to GitHub
-
-After checking that environment files and dependencies are excluded by `.gitignore`, publish the project:
-
-```bash
-git add .
-git commit -m "Build TaskFlow MERN task manager"
-git branch -M main
-git remote add origin https://github.com/HiKomal11/taskflow.git
-git push -u origin main
-```
-
-Replace `YOUR_USERNAME` with your GitHub username.
-
-**Important:** Never commit `.env` files, database credentials, JWT secrets, or `node_modules/`.
